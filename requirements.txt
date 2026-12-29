@@ -1,0 +1,7 @@
+mujoco
+gymnasium
+stable-baselines3
+torch
+opencv-python
+numpy
+matplotlib

@@ -1,2 +1,116 @@
-# iw_hub_docking_rl
-Train an iw_hub AMR to dock rear-first to an ArUco marker with reinforcement learning in MuJoCo, compared with a classical controller. Trains on a CPU.
+# iw_hub docking with reinforcement learning
+
+An iw_hub mobile robot learns to reverse onto a charging dock in MuJoCo. It finds the dock with a rear camera and an ArUco marker, and a policy trained with PPO does the driving. Training takes about 10 minutes on a laptop, without a GPU.
+
+![Left: the robot in front of the dock. Right: the rear camera's view, with the detected marker outlined in green](images/scene.png)
+
+## Results
+
+Each controller docked from the same 1000 random starts, about 1 m from the dock:
+
+| Controller | Docked | Typical time | Slowest 5% | Side error |
+|---|---|---|---|---|
+| Simple controller (hand-written) | 99.3% | 18.7 s | over 28.5 s | 4.7 mm |
+| RL policy | 90.1% | 10.0 s | over 10.9 s | 6.0 mm |
+| **RL + retry** | **99.8%** | **10.6 s** | over 18.1 s | 4.2 mm |
+
+![Success rate and docking time of the three controllers](results/comparison.png)
+
+- The **RL policy** alone is almost twice as fast as the simple controller, but in 99 of the 1000 starts it touched the dock crooked.
+- **RL + retry** adds one rule: if the robot is about to touch the dock crooked, it drives forward and tries again. That keeps most of the speed and removes almost all of the failures.
+
+A docking counts as good when the robot touches the dock within 20 mm and 3 degrees. Times and side errors are medians over the good dockings. Every single run is in [`results/comparison.csv`](results/comparison.csv).
+
+## Install
+
+You need Python 3.10 or newer on Linux, or on Windows with WSL 2.
+
+```bash
+git clone https://github.com/SHARATHNPAYYADI/iw_hub_docking_rl.git
+cd iw_hub_docking_rl
+python3 -m venv .venv
+source .venv/bin/activate
+pip install torch --index-url https://download.pytorch.org/whl/cpu   # smaller, CPU-only version
+pip install -r requirements.txt
+```
+
+Tested with Python 3.10 and MuJoCo 3.17, and with Python 3.12 and MuJoCo 4.2.
+
+## Try it
+
+Watch the trained policy dock. It simulates for some seconds first, then plays in the viewer:
+
+```bash
+python dock.py --rl --retry --start 12
+```
+
+Drive the robot yourself with the arrow keys (click inside the window first):
+
+```bash
+python drive.py
+```
+
+Dock from 10 random starts, using rendered camera pictures:
+
+```bash
+python check_docking.py                # simple controller
+python check_docking.py --rl           # RL policy
+python check_docking.py --rl --retry   # RL + retry
+```
+
+## Train your own policy
+
+```bash
+python train.py --out my_policy.zip
+python check_docking.py --rl --policy my_policy.zip
+python compare.py --policy my_policy.zip
+```
+
+Without `--out`, training overwrites the included `docking_policy.zip`. `compare.py` saves a new `comparison.png` and `comparison.csv` in the main folder and leaves `results/` alone.
+
+## How it works
+
+```
+rear camera -> detector.py --+
+                             +-> pose_filter.py -> controller.py -> v, w -> wheels
+wheel movement --------------+
+```
+
+1. **Detector.** OpenCV finds the marker and calculates its distance, side offset and angle. A flat marker can fit two different angles, so it can return two answers.
+2. **Pose filter.** The estimate moves with the wheels, and each picture pulls it a little towards what the camera saw. It also chooses between the two marker angles.
+3. **Controller.** It turns the estimated position into a forward speed `v` and a turn rate `w`, like `/cmd_vel` in ROS. All controllers get the same estimate, never the true position.
+
+### The RL policy
+
+- **Input, 7 numbers:** distance to the dock, side offset of the robot's rear, side offset of its wheel axle, angle, the last `v` and `w`, and the time since the marker was last seen.
+- **Output, 2 numbers:** `v` (up to 0.15 m/s) and `w` (up to 0.3 rad/s), 10 times per second. A safety limit slows the robot down near the dock.
+- **Reward:** getting closer, straighter and more centred is good. A good docking earns a bonus, and a crooked one, driving away or losing the marker costs points. Time and jerky driving cost a little.
+- **Training:** PPO from Stable-Baselines3, with a small network (two layers of 64) and 1 million steps. The starts get harder during the first half.
+
+Rendering pictures is slow, so training and `compare.py` calculate what the detector would answer and add errors to it. Every attempt also changes the wheel grip, robot weight, motor delay, camera delay, camera angle and missed pictures, so the policy can't rely on one perfect simulation. `check_docking.py` and `dock.py` use rendered pictures.
+
+## Files
+
+| File | What it does |
+|---|---|
+| `iw_hub_dock.xml`, `marker.png` | The MuJoCo scene: robot, dock, rear camera and marker (DICT_4X4_50, id 0) |
+| `robot.py` | Turns `v` and `w` into wheel speeds, with acceleration limits and motor delay |
+| `camera.py`, `detector.py` | Take a rear camera picture and find the marker in it |
+| `pose_filter.py` | Combines wheels and camera into one position estimate |
+| `controller.py` | The simple controller, the RL policy and RL + retry |
+| `docking.py` | One complete docking attempt, and what counts as a good one |
+| `docking_env.py`, `train.py` | The Gymnasium training environment and the PPO training |
+| `docking_policy.zip` | The trained policy |
+| `compare.py`, `results/` | The comparison on 1000 starts, and its results |
+| `dock.py`, `drive.py` | Watch a docking, or drive by hand |
+| `check_scene.py`, `check_drive.py`, `check_marker.py`, `check_docking.py` | Quick checks of each part, in this order |
+
+## Limits
+
+- Everything here is simulation. Nothing has been tested on a real robot.
+- The robot's sizes come from NVIDIA's iw_hub model for Isaac Sim 5.1. The dock, the marker size and the rear camera position are assumptions, and so are the 20 mm and 3 degree limits.
+- The results above use calculated camera errors, not rendered pictures.
+
+## License
+
+[MIT](LICENSE)
