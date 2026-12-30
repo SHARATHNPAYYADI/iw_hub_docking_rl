@@ -2,6 +2,8 @@
 
 An iw_hub mobile robot learns to reverse onto a charging dock in MuJoCo. It finds the dock with a rear camera and an ArUco marker, and a policy trained with PPO does the driving. Training takes about 10 minutes on a laptop, without a GPU.
 
+![The robot docks with the trained policy. Right: the rear camera's view, with the marker outlined in green](images/docking_demo.gif)
+
 ![Left: the robot in front of the dock. Right: the rear camera's view, with the detected marker outlined in green](images/scene.png)
 
 ## Results
@@ -20,6 +22,47 @@ Each controller docked from the same 1000 random starts, about 1 m from the dock
 - **RL + retry** adds one rule: if the robot is about to touch the dock crooked, it drives forward and tries again. That keeps most of the speed and removes almost all of the failures.
 
 A docking counts as good when the robot touches the dock within 20 mm and 3 degrees. Times and side errors are medians over the good dockings. Every single run is in [`results/comparison.csv`](results/comparison.csv).
+
+These numbers assume a clean, well-lit marker. The next part shows what happens when it isn't.
+
+## Stress test: glare, shadow, blur and dirt
+
+A real camera has to deal with lamps, shadows and dirty markers. `stress_test.py` adds these errors to the rendered camera pictures and lets RL + retry dock from the same 60 starts at each level.
+
+![The four camera errors at three levels](images/error_examples.png)
+
+With OpenCV's normal marker detection, docking often failed. The driving was rarely the problem: the robot mostly couldn't find the marker, or lost it on the way. So `detector.py` now does more:
+
+- It accepts a slightly damaged marker, and tries a brightened picture if it finds nothing.
+- It measures the marker's sides again at 160 places and ignores the ones that don't fit, because glare or dirt covers them.
+
+The policy is the same in both columns. It was not trained again.
+
+| Error | Mild: before → after | Strong: before → after | Extreme: before → after |
+|---|---|---|---|
+| Glare | 100% → **100%** | 67% → **95%** | 7% → **37%** |
+| Shadow | 93% → **100%** | 75% → **100%** | 18% → **100%** |
+| Blur | 100% → **100%** | 98% → **100%** | 82% → **100%** |
+| Dirt | 83% → **97%** | 62% → **95%** | 30% → **85%** |
+| All four | 62% → **97%** | 7% → **40%** | not tested |
+
+Without extra errors, both detectors docked from all 60 starts.
+
+![Docking success before and after the better detector, for every error and level](results/stress_test.png)
+
+![The same start with a dark shadow. Left: the normal detection never finds the marker. Right: the improved detector docks](images/stress_demo.gif)
+
+**Glare is still the weak spot.** When a lamp hides too much of the marker, the robot can't find it. It then stays parked or stops, instead of guessing.
+
+With 60 starts, each percentage can be off by about 6 to 13 points. Every run is in [`results/stress_pictures.csv`](results/stress_pictures.csv) and [`results/stress_basic.csv`](results/stress_basic.csv).
+
+**Docking demo video:**
+
+https://github.com/user-attachments/assets/542b9fb3-4bce-4b70-8408-fd5b66187748
+
+**Stress test video:**
+
+https://github.com/user-attachments/assets/e927cdd0-c7d6-4cbe-8b28-50e078636074
 
 ## Install
 
@@ -58,6 +101,18 @@ python check_docking.py --rl           # RL policy
 python check_docking.py --rl --retry   # RL + retry
 ```
 
+## Run the stress test
+
+```bash
+python camera_errors.py          # saves a picture of every error
+python stress_test.py            # improved detector, 20 starts per test
+python stress_test.py --basic    # OpenCV's normal detection
+python stress_chart.py           # draws the before and after chart
+python stress_test.py --numbers  # wider starts and tighter limits, without pictures
+```
+
+The two picture tests are slow. Use `--runs 60` for the numbers above, and `--workers 1` if your computer runs out of memory.
+
 ## Train your own policy
 
 ```bash
@@ -76,7 +131,7 @@ rear camera -> detector.py --+
 wheel movement --------------+
 ```
 
-1. **Detector.** OpenCV finds the marker and calculates its distance, side offset and angle. A flat marker can fit two different angles, so it can return two answers.
+1. **Detector.** OpenCV finds the marker, and the code measures its four sides again to get more exact corners. From those it calculates the distance, side offset and angle. A flat marker can fit two different angles, so it can return two answers.
 2. **Pose filter.** The estimate moves with the wheels, and each picture pulls it a little towards what the camera saw. It also chooses between the two marker angles.
 3. **Controller.** It turns the estimated position into a forward speed `v` and a turn rate `w`, like `/cmd_vel` in ROS. All controllers get the same estimate, never the true position.
 
@@ -102,6 +157,9 @@ Rendering pictures is slow, so training and `compare.py` calculate what the dete
 | `docking_env.py`, `train.py` | The Gymnasium training environment and the PPO training |
 | `docking_policy.zip` | The trained policy |
 | `compare.py`, `results/` | The comparison on 1000 starts, and its results |
+| `camera_errors.py` | Adds glare, shadow, blur and dirt to the camera pictures |
+| `stress_test.py`, `stress_chart.py` | The stress test, and its before and after chart |
+| `make_video.py`, `make_stress_video.py`, `videos/` | The demo videos, and the scripts that make them |
 | `dock.py`, `drive.py` | Watch a docking, or drive by hand |
 | `check_scene.py`, `check_drive.py`, `check_marker.py`, `check_docking.py` | Quick checks of each part, in this order |
 
@@ -109,7 +167,8 @@ Rendering pictures is slow, so training and `compare.py` calculate what the dete
 
 - Everything here is simulation. Nothing has been tested on a real robot.
 - The robot's sizes come from NVIDIA's iw_hub model for Isaac Sim 5.1. The dock, the marker size and the rear camera position are assumptions, and so are the 20 mm and 3 degree limits.
-- The results above use calculated camera errors, not rendered pictures.
+- The results on 1000 starts use calculated camera errors. The stress test uses rendered pictures, but only 60 starts per number.
+- We chose the glare, shadow, blur and dirt levels ourselves, so that failures start somewhere between mild and extreme. They are not measured from a real camera.
 
 ## License
 
