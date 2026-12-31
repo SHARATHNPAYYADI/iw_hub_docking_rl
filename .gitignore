@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Made again each time you run the scripts
+/rear_view.png
+/comparison.png
+/comparison.csv
+MUJOCO_LOG.TXT
+/still_*.png
+/*.mp4
+/make_stress_video.py
+/make_video.py

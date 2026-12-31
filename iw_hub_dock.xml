@@ -1,0 +1,76 @@
+<mujoco model="iw_hub rear-first docking">
+  <!--
+    World frame = DOCK frame. x = 0 is the face of the charging pad, +x points out of the dock.
+    The robot faces +x (away from the dock) and drives BACKWARDS (-x) to dock.
+    Robot numbers come from NVIDIA's iw_hub.usd / iw_hub_ROS.usd (Isaac Sim 5.1).
+  -->
+  <compiler angle="degree"/>
+  <option timestep="0.005" integrator="implicitfast" cone="elliptic" impratio="10"/>
+  <visual>
+    <global offwidth="1280" offheight="960"/>
+    <map znear="0.005"/>
+    <headlight ambient="0.45 0.45 0.45" diffuse="0.5 0.5 0.5" specular="0 0 0"/>
+  </visual>
+  <statistic center="1 0 0.2" extent="2.5"/>
+
+  <asset>
+    <texture name="grid" type="2d" builtin="checker" rgb1="0.80 0.82 0.84" rgb2="0.72 0.74 0.77" width="256" height="256"/>
+    <material name="floor" texture="grid" texrepeat="1 1" texuniform="true"/>
+    <texture name="marker" type="2d" file="marker.png"/>
+    <material name="marker" texture="marker" texrepeat="1 1" texuniform="false" specular="0" shininess="0"/>
+  </asset>
+
+  <worldbody>
+    <light pos="1 0 3" dir="0 0 -1" diffuse="0.4 0.4 0.4"/>
+    <geom name="ground" type="plane" size="6 6 0.1" material="floor" friction="0.8 0.005 0.0001"/>
+
+    <!-- Dock: low charging pad, with the marker on a panel set 0.30 m back so it stays in view -->
+    <body name="dock">
+      <geom name="pad" type="box" pos="-0.15 0 0.035" size="0.15 0.15 0.035" rgba="0.15 0.55 0.35 1"/>
+      <geom name="panel" type="box" pos="-0.32 0 0.175" size="0.02 0.25 0.175" rgba="0.35 0.38 0.42 1"/>
+      <!-- 0.14 m white card holding a 0.10 m ArUco marker (DICT_4X4_50, id 0) -->
+      <geom name="marker" type="plane" pos="-0.299 0 0.13" size="0.07 0.07 0.01" xyaxes="0 1 0 0 0 1"
+            material="marker" contype="0" conaffinity="0"/>
+    </body>
+
+    <body name="base_link" pos="2.05 0 0.08">
+      <freejoint name="root"/>
+      <!-- 30 kg chassis + 10 kg lift, centred on the wheel axle as in Isaac, + 3 kg of casters -->
+      <inertial pos="-0.047 0 0" mass="43" diaginertia="1.5 8.2 9.5"/>
+      <geom name="chassis_low" type="box" pos="-0.3201 0 0.0048" size="0.71 0.325 0.05" rgba="0.25 0.28 0.32 1" mass="0"/>
+      <geom name="chassis_top" type="box" pos="-0.3291 0 0.0937" size="0.575 0.325 0.05" rgba="0.93 0.55 0.15 1" mass="0"/>
+      <geom name="nose" type="box" pos="0.392 0 0.03" size="0.004 0.2 0.015" rgba="1 1 1 1" contype="0" conaffinity="0" mass="0"/>
+      <!-- Isaac's caster contacts are frictionless spheres, so swivels are left out -->
+      <geom name="caster_l" type="sphere" pos="-0.6772 0.0935 -0.0103" size="0.07" mass="1.5" condim="1" priority="1" friction="0 0 0" rgba="0.1 0.1 0.1 1"/>
+      <geom name="caster_r" type="sphere" pos="-0.6772 -0.0935 -0.0103" size="0.07" mass="1.5" condim="1" priority="1" friction="0 0 0" rgba="0.1 0.1 0.1 1"/>
+      <!-- Rear camera: 0.13 m above the floor, looking backwards. 90 deg wide -->
+      <geom name="camera_body" type="box" pos="-1.028 0 0.066" size="0.006 0.03 0.008" contype="0" conaffinity="0" mass="0" rgba="0 0 0 1"/>
+      <camera name="rear_camera" pos="-1.035 0 0.05" xyaxes="0 1 0 0 0 1" fovy="73.74"/>
+      <site name="rear" pos="-1.0301 0 0" size="0.01"/>
+
+      <body name="left_wheel" pos="0 0.2896 0">
+        <joint name="left_wheel_joint" type="hinge" axis="0 1 0" damping="0.05" armature="1.0"/>
+        <geom name="left_wheel" type="cylinder" zaxis="0 1 0" size="0.08 0.025" mass="3" priority="1" condim="4" friction="0.9 0.01 0.0001" rgba="0.1 0.1 0.1 1"/>
+      </body>
+      <body name="right_wheel" pos="0 -0.2896 0">
+        <joint name="right_wheel_joint" type="hinge" axis="0 1 0" damping="0.05" armature="1.0"/>
+        <geom name="right_wheel" type="cylinder" zaxis="0 1 0" size="0.08 0.025" mass="3" priority="1" condim="4" friction="0.9 0.01 0.0001" rgba="0.1 0.1 0.1 1"/>
+      </body>
+    </body>
+
+    <camera name="overview" pos="1.2 -2.6 1.9" xyaxes="1 0 0 0 0.6 0.8" fovy="50"/>
+  </worldbody>
+
+  <contact>
+    <exclude body1="base_link" body2="left_wheel"/>
+    <exclude body1="base_link" body2="right_wheel"/>
+  </contact>
+
+  <!-- armature is the geared motor inertia. Do not shrink it (or raise kv) at this timestep: the
+       wheel servo then becomes too stiff and the body turns further than the wheels do. -->
+  <!-- ctrl is the wheel speed in rad/s. 14 rad/s x 0.08 m = 1.1 m/s. -->
+  <actuator>
+    <velocity name="left_motor" joint="left_wheel_joint" kv="100" ctrlrange="-14 14" forcerange="-60 60"/>
+    <velocity name="right_motor" joint="right_wheel_joint" kv="100" ctrlrange="-14 14" forcerange="-60 60"/>
+  </actuator>
+</mujoco>

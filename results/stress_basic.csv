@@ -1,0 +1,901 @@
+test,controller,start,docked,result,seconds,side_mm,yaw_deg,pictures,marker_found
+no extra errors,RL + retry,0,True,docked,16.7,5.17,0.61,83,83
+no extra errors,RL + retry,1,True,docked,10.7,2.05,0.29,53,53
+no extra errors,RL + retry,2,True,docked,10.6,3.0,0.6,53,53
+no extra errors,RL + retry,3,True,docked,16.9,1.94,0.84,84,84
+no extra errors,RL + retry,4,True,docked,9.3,2.28,1.06,46,46
+no extra errors,RL + retry,5,True,docked,16.8,5.18,0.16,84,84
+no extra errors,RL + retry,6,True,docked,16.6,3.79,1.05,83,83
+no extra errors,RL + retry,7,True,docked,23.7,0.99,0.18,118,118
+no extra errors,RL + retry,8,True,docked,15.8,4.21,0.85,79,79
+no extra errors,RL + retry,9,True,docked,16.3,6.99,0.48,81,81
+no extra errors,RL + retry,10,True,docked,9.9,2.03,0.07,49,49
+no extra errors,RL + retry,11,True,docked,10.1,5.42,1.14,50,50
+no extra errors,RL + retry,12,True,docked,16.6,0.12,0.16,83,83
+no extra errors,RL + retry,13,True,docked,8.9,2.49,0.02,44,44
+no extra errors,RL + retry,14,True,docked,9.5,4.47,0.38,47,47
+no extra errors,RL + retry,15,True,docked,8.9,0.34,0.75,44,44
+no extra errors,RL + retry,16,True,docked,16.6,1.07,0.65,83,83
+no extra errors,RL + retry,17,True,docked,9.6,2.2,0.56,48,48
+no extra errors,RL + retry,18,True,docked,15.8,0.76,0.35,79,79
+no extra errors,RL + retry,19,True,docked,15.8,4.32,1.1,79,79
+no extra errors,RL + retry,20,True,docked,17.3,0.02,0.45,86,86
+no extra errors,RL + retry,21,True,docked,18.1,0.25,0.31,90,90
+no extra errors,RL + retry,22,True,docked,16.7,3.55,0.91,83,83
+no extra errors,RL + retry,23,True,docked,9.0,3.04,1.08,45,45
+no extra errors,RL + retry,24,True,docked,9.2,3.09,1.15,46,46
+no extra errors,RL + retry,25,True,docked,17.0,0.58,0.63,85,85
+no extra errors,RL + retry,26,True,docked,24.1,3.57,0.02,120,120
+no extra errors,RL + retry,27,True,docked,17.5,2.54,0.1,87,87
+no extra errors,RL + retry,28,True,docked,16.7,2.01,1.14,83,83
+no extra errors,RL + retry,29,True,docked,9.7,3.93,0.16,48,48
+no extra errors,RL + retry,30,True,docked,16.8,6.88,0.56,84,84
+no extra errors,RL + retry,31,True,docked,16.2,3.43,1.16,81,81
+no extra errors,RL + retry,32,True,docked,10.6,1.45,0.86,53,53
+no extra errors,RL + retry,33,True,docked,16.6,4.41,0.79,83,83
+no extra errors,RL + retry,34,True,docked,9.4,9.19,0.79,47,47
+no extra errors,RL + retry,35,True,docked,10.8,2.44,0.22,54,54
+no extra errors,RL + retry,36,True,docked,16.9,1.1,0.76,84,84
+no extra errors,RL + retry,37,True,docked,16.4,1.04,1.23,82,82
+no extra errors,RL + retry,38,True,docked,17.6,0.2,1.16,88,88
+no extra errors,RL + retry,39,True,docked,17.0,0.17,0.59,85,85
+no extra errors,RL + retry,40,True,docked,9.3,1.0,0.79,46,46
+no extra errors,RL + retry,41,True,docked,10.4,0.1,0.83,52,52
+no extra errors,RL + retry,42,True,docked,17.3,1.07,0.79,86,86
+no extra errors,RL + retry,43,True,docked,15.7,4.49,0.81,78,78
+no extra errors,RL + retry,44,True,docked,9.9,2.9,1.29,49,49
+no extra errors,RL + retry,45,True,docked,16.2,3.46,0.7,81,81
+no extra errors,RL + retry,46,True,docked,9.2,7.13,1.5,46,46
+no extra errors,RL + retry,47,True,docked,16.6,3.07,0.6,83,83
+no extra errors,RL + retry,48,True,docked,16.9,7.35,0.72,84,84
+no extra errors,RL + retry,49,True,docked,17.9,4.07,1.11,89,89
+no extra errors,RL + retry,50,True,docked,8.8,7.46,0.65,44,44
+no extra errors,RL + retry,51,True,docked,9.3,1.05,1.45,46,46
+no extra errors,RL + retry,52,True,docked,16.1,0.49,0.5,80,80
+no extra errors,RL + retry,53,True,docked,10.6,3.83,1.22,53,53
+no extra errors,RL + retry,54,True,docked,17.0,0.72,0.25,85,85
+no extra errors,RL + retry,55,True,docked,17.5,3.08,0.97,87,87
+no extra errors,RL + retry,56,True,docked,9.7,2.78,0.88,48,48
+no extra errors,RL + retry,57,True,docked,16.9,2.23,0.37,84,84
+no extra errors,RL + retry,58,True,docked,17.4,3.91,0.41,87,87
+no extra errors,RL + retry,59,True,docked,9.6,4.77,0.3,48,48
+"glare, mild",RL + retry,0,True,docked,16.6,4.89,0.88,83,83
+"glare, mild",RL + retry,1,True,docked,10.7,0.81,0.09,53,53
+"glare, mild",RL + retry,2,True,docked,10.6,1.05,0.7,53,53
+"glare, mild",RL + retry,3,True,docked,16.9,1.94,0.84,84,84
+"glare, mild",RL + retry,4,True,docked,9.3,3.66,1.02,46,46
+"glare, mild",RL + retry,5,True,docked,16.8,0.87,0.29,84,84
+"glare, mild",RL + retry,6,True,docked,16.6,4.46,0.97,83,83
+"glare, mild",RL + retry,7,True,docked,23.7,0.69,0.07,118,118
+"glare, mild",RL + retry,8,True,docked,22.9,2.86,0.26,114,114
+"glare, mild",RL + retry,9,True,docked,16.3,4.05,0.53,81,81
+"glare, mild",RL + retry,10,True,docked,9.9,2.76,0.07,49,49
+"glare, mild",RL + retry,11,True,docked,10.1,4.17,1.14,50,50
+"glare, mild",RL + retry,12,True,docked,17.5,0.9,0.41,87,87
+"glare, mild",RL + retry,13,True,docked,8.9,1.96,0.23,44,44
+"glare, mild",RL + retry,14,True,docked,9.5,4.47,0.38,47,47
+"glare, mild",RL + retry,15,True,docked,8.9,3.5,0.56,44,44
+"glare, mild",RL + retry,16,True,docked,16.6,1.87,0.14,83,83
+"glare, mild",RL + retry,17,True,docked,9.6,2.13,0.51,48,48
+"glare, mild",RL + retry,18,True,docked,15.8,0.98,0.43,79,79
+"glare, mild",RL + retry,19,True,docked,24.0,6.3,0.34,120,120
+"glare, mild",RL + retry,20,True,docked,9.1,5.55,1.56,45,45
+"glare, mild",RL + retry,21,True,docked,10.7,3.14,0.69,53,53
+"glare, mild",RL + retry,22,True,docked,16.7,8.18,0.41,83,83
+"glare, mild",RL + retry,23,True,docked,16.2,4.52,0.19,81,81
+"glare, mild",RL + retry,24,True,docked,17.7,5.08,0.33,88,88
+"glare, mild",RL + retry,25,True,docked,17.0,1.13,0.3,85,85
+"glare, mild",RL + retry,26,True,docked,16.7,2.43,0.89,83,83
+"glare, mild",RL + retry,27,True,docked,17.5,2.91,0.5,87,87
+"glare, mild",RL + retry,28,True,docked,16.7,5.5,0.88,83,83
+"glare, mild",RL + retry,29,True,docked,9.7,2.22,0.02,48,48
+"glare, mild",RL + retry,30,True,docked,16.7,1.96,0.95,83,83
+"glare, mild",RL + retry,31,True,docked,23.9,1.77,0.24,119,119
+"glare, mild",RL + retry,32,True,docked,10.6,1.4,0.75,53,53
+"glare, mild",RL + retry,33,True,docked,16.6,4.08,1.17,83,83
+"glare, mild",RL + retry,34,True,docked,9.4,5.57,0.98,47,47
+"glare, mild",RL + retry,35,True,docked,10.8,0.7,0.43,54,54
+"glare, mild",RL + retry,36,True,docked,9.9,4.29,2.04,49,49
+"glare, mild",RL + retry,37,True,docked,23.8,0.51,0.44,119,119
+"glare, mild",RL + retry,38,True,docked,24.8,5.08,0.34,124,124
+"glare, mild",RL + retry,39,True,docked,17.0,2.48,0.51,85,85
+"glare, mild",RL + retry,40,True,docked,9.3,1.65,0.78,46,46
+"glare, mild",RL + retry,41,True,docked,10.4,1.27,0.78,52,52
+"glare, mild",RL + retry,42,True,docked,17.8,1.38,0.61,89,89
+"glare, mild",RL + retry,43,True,docked,15.7,2.96,0.88,78,78
+"glare, mild",RL + retry,44,True,docked,9.9,3.86,1.2,49,49
+"glare, mild",RL + retry,45,True,docked,16.2,1.96,0.94,81,81
+"glare, mild",RL + retry,46,True,docked,9.2,6.08,1.42,46,46
+"glare, mild",RL + retry,47,True,docked,16.6,2.27,0.83,83,83
+"glare, mild",RL + retry,48,True,docked,16.9,3.55,1.01,84,84
+"glare, mild",RL + retry,49,True,docked,17.9,1.74,1.27,89,89
+"glare, mild",RL + retry,50,True,docked,8.8,6.93,0.75,44,44
+"glare, mild",RL + retry,51,True,docked,9.3,5.06,1.11,46,46
+"glare, mild",RL + retry,52,True,docked,16.1,0.49,0.5,80,80
+"glare, mild",RL + retry,53,True,docked,10.6,4.33,1.11,53,53
+"glare, mild",RL + retry,54,True,docked,10.2,4.6,1.38,51,51
+"glare, mild",RL + retry,55,True,docked,17.5,5.97,0.82,87,87
+"glare, mild",RL + retry,56,True,docked,9.7,2.58,0.21,48,48
+"glare, mild",RL + retry,57,True,docked,9.9,7.26,1.59,49,49
+"glare, mild",RL + retry,58,True,docked,17.4,4.22,0.41,87,87
+"glare, mild",RL + retry,59,True,docked,9.6,4.3,0.22,48,48
+"glare, strong",RL + retry,0,False,never found the marker,10.0,,,50,0
+"glare, strong",RL + retry,1,False,never found the marker,10.0,,,50,0
+"glare, strong",RL + retry,2,True,docked,18.4,1.92,0.85,92,48
+"glare, strong",RL + retry,3,False,never found the marker,10.0,,,50,0
+"glare, strong",RL + retry,4,True,docked,9.3,4.88,0.86,46,46
+"glare, strong",RL + retry,5,True,docked,16.8,2.2,0.57,84,82
+"glare, strong",RL + retry,6,True,docked,16.6,2.56,0.6,83,80
+"glare, strong",RL + retry,7,True,docked,16.8,4.4,0.89,84,80
+"glare, strong",RL + retry,8,True,docked,15.8,2.31,1.41,79,78
+"glare, strong",RL + retry,9,True,docked,16.3,2.63,0.7,81,80
+"glare, strong",RL + retry,10,False,never found the marker,10.0,,,50,0
+"glare, strong",RL + retry,11,True,docked,10.1,5.39,1.21,50,50
+"glare, strong",RL + retry,12,True,docked,16.6,1.52,0.09,83,82
+"glare, strong",RL + retry,13,False,never found the marker,10.0,,,50,0
+"glare, strong",RL + retry,14,False,never found the marker,10.0,,,50,6
+"glare, strong",RL + retry,15,True,docked,8.8,2.04,0.9,44,44
+"glare, strong",RL + retry,16,False,never found the marker,10.0,,,50,0
+"glare, strong",RL + retry,17,True,docked,9.6,4.76,0.39,48,47
+"glare, strong",RL + retry,18,True,docked,8.8,3.51,1.44,44,44
+"glare, strong",RL + retry,19,True,docked,15.8,7.7,0.7,79,77
+"glare, strong",RL + retry,20,False,never found the marker,10.0,,,50,0
+"glare, strong",RL + retry,21,True,docked,19.4,0.75,0.32,97,87
+"glare, strong",RL + retry,22,True,docked,16.7,3.33,0.92,83,82
+"glare, strong",RL + retry,23,True,docked,18.8,2.59,0.06,94,69
+"glare, strong",RL + retry,24,False,never found the marker,10.0,,,50,0
+"glare, strong",RL + retry,25,True,docked,17.0,1.45,0.55,85,82
+"glare, strong",RL + retry,26,True,docked,18.3,0.95,0.72,91,80
+"glare, strong",RL + retry,27,True,docked,18.0,4.22,0.17,90,90
+"glare, strong",RL + retry,28,True,docked,16.6,5.2,1.18,83,74
+"glare, strong",RL + retry,29,True,docked,9.7,2.67,0.08,48,38
+"glare, strong",RL + retry,30,False,never found the marker,10.0,,,50,0
+"glare, strong",RL + retry,31,False,never found the marker,10.0,,,50,0
+"glare, strong",RL + retry,32,True,docked,10.6,0.91,0.87,53,52
+"glare, strong",RL + retry,33,True,docked,16.5,3.54,1.32,82,82
+"glare, strong",RL + retry,34,True,docked,10.2,7.14,0.71,51,47
+"glare, strong",RL + retry,35,True,docked,10.8,2.98,0.28,54,54
+"glare, strong",RL + retry,36,True,docked,17.5,2.34,0.97,87,87
+"glare, strong",RL + retry,37,False,never found the marker,10.0,,,50,0
+"glare, strong",RL + retry,38,False,never found the marker,10.0,,,50,0
+"glare, strong",RL + retry,39,True,docked,17.0,4.0,0.38,85,81
+"glare, strong",RL + retry,40,True,docked,9.3,2.45,0.64,46,45
+"glare, strong",RL + retry,41,False,never found the marker,10.0,,,50,2
+"glare, strong",RL + retry,42,False,never found the marker,10.0,,,50,0
+"glare, strong",RL + retry,43,False,never found the marker,10.0,,,50,0
+"glare, strong",RL + retry,44,False,lost the marker,4.0,,,20,9
+"glare, strong",RL + retry,45,True,docked,16.2,3.36,0.81,81,81
+"glare, strong",RL + retry,46,True,docked,9.2,2.71,1.01,46,46
+"glare, strong",RL + retry,47,False,lost the marker,3.6,,,18,8
+"glare, strong",RL + retry,48,True,docked,23.9,0.57,0.02,119,119
+"glare, strong",RL + retry,49,True,docked,17.9,3.1,1.08,89,89
+"glare, strong",RL + retry,50,True,docked,10.0,4.99,0.91,50,43
+"glare, strong",RL + retry,51,False,never found the marker,10.0,,,50,3
+"glare, strong",RL + retry,52,False,never found the marker,10.0,,,50,0
+"glare, strong",RL + retry,53,True,docked,10.6,4.1,0.77,53,53
+"glare, strong",RL + retry,54,True,docked,11.3,2.61,1.46,56,50
+"glare, strong",RL + retry,55,True,docked,17.5,3.69,0.89,87,83
+"glare, strong",RL + retry,56,True,docked,9.7,1.4,0.13,48,48
+"glare, strong",RL + retry,57,True,docked,21.5,2.56,0.16,107,88
+"glare, strong",RL + retry,58,True,docked,20.2,5.82,0.04,101,83
+"glare, strong",RL + retry,59,True,docked,9.6,2.87,0.11,48,48
+"glare, extreme",RL + retry,0,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,1,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,2,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,3,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,4,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,5,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,6,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,7,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,8,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,9,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,10,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,11,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,12,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,13,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,14,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,15,True,docked,8.8,4.71,0.82,44,42
+"glare, extreme",RL + retry,16,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,17,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,18,False,never found the marker,10.0,,,50,3
+"glare, extreme",RL + retry,19,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,20,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,21,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,22,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,23,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,24,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,25,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,26,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,27,True,docked,13.6,3.72,1.49,68,49
+"glare, extreme",RL + retry,28,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,29,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,30,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,31,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,32,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,33,False,lost the marker,11.7,,,58,48
+"glare, extreme",RL + retry,34,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,35,False,never found the marker,10.0,,,50,2
+"glare, extreme",RL + retry,36,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,37,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,38,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,39,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,40,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,41,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,42,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,43,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,44,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,45,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,46,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,47,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,48,False,ran out of time,41.8,,,209,174
+"glare, extreme",RL + retry,49,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,50,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,51,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,52,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,53,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,54,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,55,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,56,True,docked,31.1,4.49,0.65,155,125
+"glare, extreme",RL + retry,57,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,58,False,never found the marker,10.0,,,50,0
+"glare, extreme",RL + retry,59,True,docked,9.6,3.97,0.28,48,47
+"shadow, mild",RL + retry,0,False,crooked,9.4,22.57,3.12,47,47
+"shadow, mild",RL + retry,1,True,docked,10.7,1.07,0.13,53,53
+"shadow, mild",RL + retry,2,True,docked,10.6,3.42,0.83,53,53
+"shadow, mild",RL + retry,3,True,docked,9.5,14.38,2.61,47,47
+"shadow, mild",RL + retry,4,True,docked,9.3,2.52,1.02,46,46
+"shadow, mild",RL + retry,5,True,docked,16.8,2.33,0.41,84,84
+"shadow, mild",RL + retry,6,True,docked,16.6,1.43,1.06,83,83
+"shadow, mild",RL + retry,7,True,docked,16.8,6.33,1.03,84,84
+"shadow, mild",RL + retry,8,True,docked,15.8,2.1,1.11,79,79
+"shadow, mild",RL + retry,9,True,docked,16.3,0.27,0.65,81,81
+"shadow, mild",RL + retry,10,True,docked,9.9,0.04,0.06,49,49
+"shadow, mild",RL + retry,11,True,docked,10.1,6.67,1.1,50,50
+"shadow, mild",RL + retry,12,True,docked,9.4,4.66,1.34,47,47
+"shadow, mild",RL + retry,13,True,docked,8.9,4.28,0.41,44,44
+"shadow, mild",RL + retry,14,True,docked,9.5,2.9,0.57,47,47
+"shadow, mild",RL + retry,15,False,lost the marker,10.5,,,52,42
+"shadow, mild",RL + retry,16,True,docked,9.5,13.76,2.43,47,47
+"shadow, mild",RL + retry,17,True,docked,9.6,0.85,0.78,48,48
+"shadow, mild",RL + retry,18,True,docked,8.8,5.13,1.49,44,44
+"shadow, mild",RL + retry,19,True,docked,15.8,6.05,0.92,79,79
+"shadow, mild",RL + retry,20,True,docked,17.3,2.98,0.51,86,86
+"shadow, mild",RL + retry,21,True,docked,10.8,0.81,0.25,54,54
+"shadow, mild",RL + retry,22,True,docked,16.7,4.07,1.1,83,83
+"shadow, mild",RL + retry,23,True,docked,16.8,7.4,0.42,84,84
+"shadow, mild",RL + retry,24,True,docked,9.2,3.09,1.26,46,46
+"shadow, mild",RL + retry,25,True,docked,17.0,4.82,0.77,85,85
+"shadow, mild",RL + retry,26,True,docked,16.7,1.07,0.93,83,83
+"shadow, mild",RL + retry,27,True,docked,17.6,2.25,0.22,88,88
+"shadow, mild",RL + retry,28,True,docked,16.7,1.3,1.22,83,83
+"shadow, mild",RL + retry,29,True,docked,9.7,5.19,0.15,48,48
+"shadow, mild",RL + retry,30,True,docked,16.7,4.07,0.64,83,83
+"shadow, mild",RL + retry,31,True,docked,16.2,4.0,1.21,81,81
+"shadow, mild",RL + retry,32,True,docked,10.7,2.81,0.62,53,53
+"shadow, mild",RL + retry,33,True,docked,16.6,3.12,0.95,83,83
+"shadow, mild",RL + retry,34,False,ran out of time,41.6,,,208,208
+"shadow, mild",RL + retry,35,True,docked,10.8,0.25,0.39,54,54
+"shadow, mild",RL + retry,36,True,docked,9.9,4.2,2.03,49,49
+"shadow, mild",RL + retry,37,True,docked,16.4,2.6,1.34,82,82
+"shadow, mild",RL + retry,38,True,docked,17.6,2.84,1.01,88,88
+"shadow, mild",RL + retry,39,False,lost the marker,11.6,,,58,48
+"shadow, mild",RL + retry,40,True,docked,9.2,7.44,1.1,46,46
+"shadow, mild",RL + retry,41,False,lost the marker,12.2,,,61,51
+"shadow, mild",RL + retry,42,True,docked,17.3,1.99,0.79,86,86
+"shadow, mild",RL + retry,43,True,docked,15.7,4.13,1.03,78,78
+"shadow, mild",RL + retry,44,True,docked,9.9,6.61,1.33,49,49
+"shadow, mild",RL + retry,45,True,docked,16.2,3.53,0.8,81,81
+"shadow, mild",RL + retry,46,True,docked,9.1,9.24,2.07,45,45
+"shadow, mild",RL + retry,47,True,docked,16.6,2.33,0.77,83,83
+"shadow, mild",RL + retry,48,True,docked,16.9,0.3,1.16,84,84
+"shadow, mild",RL + retry,49,True,docked,18.0,2.02,0.92,90,90
+"shadow, mild",RL + retry,50,True,docked,8.8,3.94,0.87,44,44
+"shadow, mild",RL + retry,51,True,docked,9.3,4.51,1.24,46,46
+"shadow, mild",RL + retry,52,True,docked,16.1,1.2,0.45,80,80
+"shadow, mild",RL + retry,53,True,docked,10.6,5.51,0.96,53,53
+"shadow, mild",RL + retry,54,True,docked,16.9,2.27,0.63,84,84
+"shadow, mild",RL + retry,55,True,docked,17.5,6.58,0.82,87,87
+"shadow, mild",RL + retry,56,True,docked,9.7,15.75,1.31,48,48
+"shadow, mild",RL + retry,57,True,docked,10.0,3.9,1.55,50,50
+"shadow, mild",RL + retry,58,True,docked,17.4,1.64,0.11,87,87
+"shadow, mild",RL + retry,59,True,docked,9.6,5.75,0.38,48,48
+"shadow, strong",RL + retry,0,True,docked,16.6,0.31,0.95,83,77
+"shadow, strong",RL + retry,1,False,never found the marker,10.0,,,50,2
+"shadow, strong",RL + retry,2,False,lost the marker,4.5,,,22,8
+"shadow, strong",RL + retry,3,False,never found the marker,10.0,,,50,0
+"shadow, strong",RL + retry,4,True,docked,9.3,4.68,0.83,46,46
+"shadow, strong",RL + retry,5,True,docked,16.8,4.69,0.52,84,84
+"shadow, strong",RL + retry,6,True,docked,16.1,1.64,0.03,80,79
+"shadow, strong",RL + retry,7,True,docked,16.8,2.87,0.98,84,84
+"shadow, strong",RL + retry,8,False,never found the marker,10.0,,,50,0
+"shadow, strong",RL + retry,9,False,never found the marker,10.0,,,50,0
+"shadow, strong",RL + retry,10,True,docked,9.9,0.37,0.08,49,49
+"shadow, strong",RL + retry,11,True,docked,10.1,3.26,1.22,50,50
+"shadow, strong",RL + retry,12,True,docked,16.7,0.59,0.05,83,83
+"shadow, strong",RL + retry,13,True,docked,8.9,6.65,0.48,44,44
+"shadow, strong",RL + retry,14,False,never found the marker,10.0,,,50,0
+"shadow, strong",RL + retry,15,False,lost the marker,10.7,,,53,40
+"shadow, strong",RL + retry,16,True,docked,9.6,5.22,1.38,48,47
+"shadow, strong",RL + retry,17,True,docked,15.4,6.46,0.69,77,68
+"shadow, strong",RL + retry,18,True,docked,16.4,0.9,0.58,82,82
+"shadow, strong",RL + retry,19,True,docked,15.8,9.38,0.98,79,79
+"shadow, strong",RL + retry,20,True,docked,16.1,0.07,0.36,80,80
+"shadow, strong",RL + retry,21,False,lost the marker,12.8,,,64,28
+"shadow, strong",RL + retry,22,True,docked,16.7,6.92,0.52,83,83
+"shadow, strong",RL + retry,23,True,docked,16.2,2.23,0.15,81,79
+"shadow, strong",RL + retry,24,True,docked,9.2,6.94,0.97,46,45
+"shadow, strong",RL + retry,25,True,docked,16.8,1.36,0.4,84,82
+"shadow, strong",RL + retry,26,True,docked,16.7,3.49,0.53,83,82
+"shadow, strong",RL + retry,27,False,never found the marker,10.0,,,50,6
+"shadow, strong",RL + retry,28,True,docked,16.7,2.08,1.0,83,83
+"shadow, strong",RL + retry,29,True,docked,9.6,1.33,0.05,48,48
+"shadow, strong",RL + retry,30,True,docked,16.7,0.75,0.96,83,83
+"shadow, strong",RL + retry,31,True,docked,16.2,1.93,1.18,81,81
+"shadow, strong",RL + retry,32,True,docked,17.2,11.69,2.77,86,79
+"shadow, strong",RL + retry,33,True,docked,16.6,2.19,0.88,83,83
+"shadow, strong",RL + retry,34,True,docked,9.4,10.35,0.76,47,47
+"shadow, strong",RL + retry,35,False,never found the marker,10.0,,,50,0
+"shadow, strong",RL + retry,36,True,docked,16.9,0.61,0.69,84,84
+"shadow, strong",RL + retry,37,True,docked,16.4,0.41,1.06,82,82
+"shadow, strong",RL + retry,38,True,docked,17.6,1.53,0.97,88,86
+"shadow, strong",RL + retry,39,False,ran out of time,41.4,,,207,200
+"shadow, strong",RL + retry,40,True,docked,29.5,9.75,2.91,147,145
+"shadow, strong",RL + retry,41,False,ran out of time,41.6,,,208,191
+"shadow, strong",RL + retry,42,True,docked,17.3,0.26,0.85,86,86
+"shadow, strong",RL + retry,43,True,docked,15.7,6.47,0.73,78,78
+"shadow, strong",RL + retry,44,True,docked,9.9,9.53,1.46,49,49
+"shadow, strong",RL + retry,45,False,never found the marker,10.0,,,50,3
+"shadow, strong",RL + retry,46,True,docked,23.7,7.65,2.05,118,116
+"shadow, strong",RL + retry,47,True,docked,16.6,1.18,0.79,83,83
+"shadow, strong",RL + retry,48,True,docked,23.9,0.11,0.05,119,119
+"shadow, strong",RL + retry,49,True,docked,18.0,4.76,0.93,90,90
+"shadow, strong",RL + retry,50,True,docked,8.8,5.37,0.78,44,44
+"shadow, strong",RL + retry,51,True,docked,9.3,0.37,1.52,46,46
+"shadow, strong",RL + retry,52,True,docked,16.5,1.37,0.7,82,82
+"shadow, strong",RL + retry,53,True,docked,10.6,4.16,1.16,53,53
+"shadow, strong",RL + retry,54,False,lost the marker,12.2,,,61,23
+"shadow, strong",RL + retry,55,True,docked,24.5,0.19,0.09,122,122
+"shadow, strong",RL + retry,56,False,lost the marker,16.3,,,81,20
+"shadow, strong",RL + retry,57,True,docked,9.9,10.12,1.48,49,49
+"shadow, strong",RL + retry,58,True,docked,17.4,2.52,0.47,87,87
+"shadow, strong",RL + retry,59,True,docked,9.6,6.15,0.4,48,48
+"shadow, extreme",RL + retry,0,False,never found the marker,10.0,,,50,0
+"shadow, extreme",RL + retry,1,False,never found the marker,10.0,,,50,0
+"shadow, extreme",RL + retry,2,False,never found the marker,10.0,,,50,0
+"shadow, extreme",RL + retry,3,False,never found the marker,10.0,,,50,0
+"shadow, extreme",RL + retry,4,False,never found the marker,10.0,,,50,1
+"shadow, extreme",RL + retry,5,False,never found the marker,10.0,,,50,0
+"shadow, extreme",RL + retry,6,False,never found the marker,10.0,,,50,0
+"shadow, extreme",RL + retry,7,True,docked,16.8,2.98,0.83,84,81
+"shadow, extreme",RL + retry,8,False,never found the marker,10.0,,,50,0
+"shadow, extreme",RL + retry,9,False,never found the marker,10.0,,,50,0
+"shadow, extreme",RL + retry,10,False,never found the marker,10.0,,,50,0
+"shadow, extreme",RL + retry,11,False,never found the marker,10.0,,,50,0
+"shadow, extreme",RL + retry,12,False,ran out of time,43.3,,,216,198
+"shadow, extreme",RL + retry,13,False,never found the marker,10.0,,,50,0
+"shadow, extreme",RL + retry,14,False,never found the marker,10.0,,,50,0
+"shadow, extreme",RL + retry,15,False,never found the marker,10.0,,,50,0
+"shadow, extreme",RL + retry,16,False,never found the marker,10.0,,,50,0
+"shadow, extreme",RL + retry,17,False,never found the marker,10.0,,,50,0
+"shadow, extreme",RL + retry,18,False,never found the marker,10.0,,,50,0
+"shadow, extreme",RL + retry,19,True,docked,15.6,5.21,1.12,78,73
+"shadow, extreme",RL + retry,20,False,never found the marker,10.0,,,50,0
+"shadow, extreme",RL + retry,21,False,never found the marker,10.0,,,50,0
+"shadow, extreme",RL + retry,22,False,never found the marker,10.0,,,50,0
+"shadow, extreme",RL + retry,23,False,never found the marker,10.0,,,50,0
+"shadow, extreme",RL + retry,24,False,never found the marker,10.0,,,50,0
+"shadow, extreme",RL + retry,25,False,never found the marker,10.0,,,50,0
+"shadow, extreme",RL + retry,26,False,never found the marker,10.0,,,50,0
+"shadow, extreme",RL + retry,27,False,never found the marker,10.0,,,50,0
+"shadow, extreme",RL + retry,28,False,never found the marker,10.0,,,50,0
+"shadow, extreme",RL + retry,29,True,docked,23.2,0.66,0.64,116,103
+"shadow, extreme",RL + retry,30,True,docked,16.8,8.57,0.48,84,80
+"shadow, extreme",RL + retry,31,True,docked,16.2,4.13,1.09,81,80
+"shadow, extreme",RL + retry,32,False,never found the marker,10.0,,,50,0
+"shadow, extreme",RL + retry,33,False,never found the marker,10.0,,,50,1
+"shadow, extreme",RL + retry,34,False,never found the marker,10.0,,,50,0
+"shadow, extreme",RL + retry,35,False,never found the marker,10.0,,,50,0
+"shadow, extreme",RL + retry,36,False,never found the marker,10.0,,,50,0
+"shadow, extreme",RL + retry,37,True,docked,16.4,0.67,1.06,82,82
+"shadow, extreme",RL + retry,38,False,never found the marker,10.0,,,50,0
+"shadow, extreme",RL + retry,39,False,never found the marker,10.0,,,50,6
+"shadow, extreme",RL + retry,40,False,lost the marker,8.6,,,43,9
+"shadow, extreme",RL + retry,41,False,lost the marker,8.2,,,41,9
+"shadow, extreme",RL + retry,42,False,never found the marker,10.0,,,50,0
+"shadow, extreme",RL + retry,43,False,never found the marker,10.0,,,50,0
+"shadow, extreme",RL + retry,44,False,never found the marker,10.0,,,50,0
+"shadow, extreme",RL + retry,45,False,never found the marker,10.0,,,50,0
+"shadow, extreme",RL + retry,46,False,never found the marker,10.0,,,50,0
+"shadow, extreme",RL + retry,47,True,docked,16.2,2.29,0.31,81,71
+"shadow, extreme",RL + retry,48,False,never found the marker,10.0,,,50,0
+"shadow, extreme",RL + retry,49,False,never found the marker,10.0,,,50,0
+"shadow, extreme",RL + retry,50,True,docked,8.8,8.2,0.71,44,43
+"shadow, extreme",RL + retry,51,False,lost the marker,9.6,,,48,18
+"shadow, extreme",RL + retry,52,True,docked,24.8,6.48,1.08,124,122
+"shadow, extreme",RL + retry,53,True,docked,10.6,5.23,1.25,53,53
+"shadow, extreme",RL + retry,54,False,never found the marker,10.0,,,50,0
+"shadow, extreme",RL + retry,55,False,never found the marker,10.0,,,50,0
+"shadow, extreme",RL + retry,56,False,never found the marker,10.0,,,50,0
+"shadow, extreme",RL + retry,57,True,docked,9.9,10.39,1.69,49,49
+"shadow, extreme",RL + retry,58,False,never found the marker,10.0,,,50,0
+"shadow, extreme",RL + retry,59,False,never found the marker,10.0,,,50,0
+"blur, mild",RL + retry,0,True,docked,16.6,5.73,0.68,83,83
+"blur, mild",RL + retry,1,True,docked,10.7,3.27,0.72,53,53
+"blur, mild",RL + retry,2,True,docked,10.7,1.12,0.14,53,53
+"blur, mild",RL + retry,3,True,docked,17.5,4.21,0.24,87,87
+"blur, mild",RL + retry,4,True,docked,9.3,4.55,1.01,46,46
+"blur, mild",RL + retry,5,True,docked,16.8,1.24,0.42,84,84
+"blur, mild",RL + retry,6,True,docked,16.6,2.17,0.92,83,83
+"blur, mild",RL + retry,7,True,docked,16.8,4.13,0.64,84,84
+"blur, mild",RL + retry,8,True,docked,15.8,5.62,0.64,79,79
+"blur, mild",RL + retry,9,True,docked,16.3,1.07,0.5,81,81
+"blur, mild",RL + retry,10,True,docked,9.9,3.22,0.41,49,49
+"blur, mild",RL + retry,11,True,docked,10.1,5.33,1.5,50,50
+"blur, mild",RL + retry,12,True,docked,9.4,1.99,1.27,47,47
+"blur, mild",RL + retry,13,True,docked,8.8,2.22,0.57,44,44
+"blur, mild",RL + retry,14,True,docked,9.5,1.7,0.83,47,47
+"blur, mild",RL + retry,15,True,docked,8.9,4.15,0.46,44,44
+"blur, mild",RL + retry,16,True,docked,30.4,1.68,0.5,152,152
+"blur, mild",RL + retry,17,True,docked,9.6,1.23,0.44,48,48
+"blur, mild",RL + retry,18,True,docked,8.8,4.08,1.38,44,44
+"blur, mild",RL + retry,19,True,docked,15.6,4.9,0.69,78,78
+"blur, mild",RL + retry,20,True,docked,9.1,3.29,1.44,45,45
+"blur, mild",RL + retry,21,True,docked,10.7,5.45,0.29,53,53
+"blur, mild",RL + retry,22,True,docked,16.7,2.59,0.83,83,83
+"blur, mild",RL + retry,23,True,docked,9.0,3.76,1.16,45,45
+"blur, mild",RL + retry,24,True,docked,9.2,2.52,1.09,46,46
+"blur, mild",RL + retry,25,True,docked,17.0,2.51,0.61,85,85
+"blur, mild",RL + retry,26,True,docked,17.1,3.62,0.62,85,85
+"blur, mild",RL + retry,27,True,docked,17.6,0.97,0.5,88,88
+"blur, mild",RL + retry,28,True,docked,16.7,6.01,0.97,83,83
+"blur, mild",RL + retry,29,True,docked,9.7,5.3,0.07,48,48
+"blur, mild",RL + retry,30,True,docked,16.7,4.51,0.66,83,83
+"blur, mild",RL + retry,31,True,docked,16.2,5.9,1.04,81,81
+"blur, mild",RL + retry,32,True,docked,10.7,1.77,0.5,53,53
+"blur, mild",RL + retry,33,True,docked,16.6,5.26,1.0,83,83
+"blur, mild",RL + retry,34,True,docked,9.4,1.55,0.91,47,47
+"blur, mild",RL + retry,35,True,docked,10.8,0.98,0.08,54,54
+"blur, mild",RL + retry,36,True,docked,9.9,9.17,2.0,49,49
+"blur, mild",RL + retry,37,True,docked,16.4,3.57,0.86,82,82
+"blur, mild",RL + retry,38,True,docked,17.7,4.79,0.55,88,88
+"blur, mild",RL + retry,39,True,docked,17.0,2.56,0.83,85,85
+"blur, mild",RL + retry,40,True,docked,9.3,0.86,0.45,46,46
+"blur, mild",RL + retry,41,True,docked,10.4,2.71,0.78,52,52
+"blur, mild",RL + retry,42,True,docked,9.9,7.54,1.64,49,49
+"blur, mild",RL + retry,43,True,docked,15.7,4.59,0.89,78,78
+"blur, mild",RL + retry,44,True,docked,9.9,4.14,0.85,49,49
+"blur, mild",RL + retry,45,True,docked,16.2,1.69,1.3,81,81
+"blur, mild",RL + retry,46,True,docked,16.5,3.07,0.2,82,82
+"blur, mild",RL + retry,47,True,docked,16.6,2.64,0.73,83,83
+"blur, mild",RL + retry,48,True,docked,16.9,2.73,1.07,84,84
+"blur, mild",RL + retry,49,True,docked,17.9,2.76,1.09,89,87
+"blur, mild",RL + retry,50,True,docked,8.8,4.5,0.9,44,44
+"blur, mild",RL + retry,51,True,docked,9.3,2.96,1.1,46,46
+"blur, mild",RL + retry,52,True,docked,16.1,0.29,0.62,80,80
+"blur, mild",RL + retry,53,True,docked,10.6,5.51,1.45,53,53
+"blur, mild",RL + retry,54,True,docked,16.9,1.61,0.84,84,84
+"blur, mild",RL + retry,55,True,docked,17.5,2.88,1.12,87,87
+"blur, mild",RL + retry,56,True,docked,9.7,1.07,0.94,48,48
+"blur, mild",RL + retry,57,True,docked,17.0,3.48,0.37,85,85
+"blur, mild",RL + retry,58,True,docked,17.4,2.77,0.8,87,87
+"blur, mild",RL + retry,59,True,docked,9.6,2.39,0.04,48,48
+"blur, strong",RL + retry,0,True,docked,16.5,12.89,1.95,82,81
+"blur, strong",RL + retry,1,True,docked,10.7,1.42,0.45,53,51
+"blur, strong",RL + retry,2,True,docked,10.6,2.04,0.6,53,52
+"blur, strong",RL + retry,3,True,docked,17.2,5.76,0.65,86,86
+"blur, strong",RL + retry,4,True,docked,9.3,0.72,1.09,46,46
+"blur, strong",RL + retry,5,True,docked,16.7,2.44,1.1,83,82
+"blur, strong",RL + retry,6,True,docked,24.1,2.77,0.44,120,117
+"blur, strong",RL + retry,7,True,docked,23.6,1.63,0.49,118,113
+"blur, strong",RL + retry,8,True,docked,22.9,0.91,0.62,114,113
+"blur, strong",RL + retry,9,True,docked,16.5,6.22,1.01,82,78
+"blur, strong",RL + retry,10,True,docked,10.2,7.88,1.04,51,48
+"blur, strong",RL + retry,11,True,docked,24.3,4.8,0.19,121,119
+"blur, strong",RL + retry,12,True,docked,9.3,10.93,2.63,46,44
+"blur, strong",RL + retry,13,True,docked,30.6,1.83,0.62,153,144
+"blur, strong",RL + retry,14,True,docked,9.4,6.56,1.36,47,47
+"blur, strong",RL + retry,15,True,docked,8.8,4.0,0.79,44,44
+"blur, strong",RL + retry,16,True,docked,9.5,7.42,2.05,47,47
+"blur, strong",RL + retry,17,True,docked,9.5,7.94,1.54,47,46
+"blur, strong",RL + retry,18,True,docked,8.7,13.13,2.03,43,43
+"blur, strong",RL + retry,19,True,docked,22.3,6.1,1.17,111,109
+"blur, strong",RL + retry,20,True,docked,15.9,4.7,1.07,79,77
+"blur, strong",RL + retry,21,True,docked,10.7,2.38,0.44,53,53
+"blur, strong",RL + retry,22,True,docked,24.2,4.45,0.44,121,120
+"blur, strong",RL + retry,23,True,docked,9.0,7.86,1.37,45,44
+"blur, strong",RL + retry,24,True,docked,9.0,10.22,1.63,45,43
+"blur, strong",RL + retry,25,True,docked,16.9,0.61,1.46,84,79
+"blur, strong",RL + retry,26,True,docked,16.7,2.15,0.8,83,82
+"blur, strong",RL + retry,27,True,docked,17.6,4.44,0.08,88,88
+"blur, strong",RL + retry,28,True,docked,24.0,5.43,0.61,120,119
+"blur, strong",RL + retry,29,True,docked,9.6,3.54,0.77,48,48
+"blur, strong",RL + retry,30,True,docked,16.6,7.59,1.69,83,82
+"blur, strong",RL + retry,31,True,docked,23.1,3.1,0.44,115,114
+"blur, strong",RL + retry,32,True,docked,10.6,3.56,0.57,53,51
+"blur, strong",RL + retry,33,True,docked,16.6,4.62,0.7,83,82
+"blur, strong",RL + retry,34,True,docked,9.3,10.57,1.98,46,46
+"blur, strong",RL + retry,35,True,docked,11.1,4.66,0.66,55,50
+"blur, strong",RL + retry,36,True,docked,9.9,11.53,1.91,49,49
+"blur, strong",RL + retry,37,True,docked,16.7,9.86,2.12,83,80
+"blur, strong",RL + retry,38,True,docked,17.6,3.79,0.75,88,87
+"blur, strong",RL + retry,39,True,docked,16.9,3.76,1.66,84,83
+"blur, strong",RL + retry,40,True,docked,9.2,5.85,1.5,46,44
+"blur, strong",RL + retry,41,True,docked,10.3,8.29,2.02,51,51
+"blur, strong",RL + retry,42,True,docked,9.8,13.69,2.69,49,49
+"blur, strong",RL + retry,43,True,docked,15.6,7.68,1.51,78,74
+"blur, strong",RL + retry,44,True,docked,9.9,3.5,0.91,49,49
+"blur, strong",RL + retry,45,True,docked,16.2,2.8,0.88,81,80
+"blur, strong",RL + retry,46,True,docked,17.4,3.8,0.65,87,87
+"blur, strong",RL + retry,47,True,docked,16.6,4.12,0.75,83,82
+"blur, strong",RL + retry,48,True,docked,16.8,9.6,1.57,84,83
+"blur, strong",RL + retry,49,False,lost the marker,19.0,,,95,69
+"blur, strong",RL + retry,50,True,docked,8.8,5.23,0.3,44,44
+"blur, strong",RL + retry,51,True,docked,9.1,6.12,2.12,45,43
+"blur, strong",RL + retry,52,True,docked,16.1,0.18,1.06,80,80
+"blur, strong",RL + retry,53,True,docked,10.5,11.27,1.88,52,51
+"blur, strong",RL + retry,54,True,docked,17.7,3.11,1.35,88,87
+"blur, strong",RL + retry,55,True,docked,32.5,1.41,0.2,162,161
+"blur, strong",RL + retry,56,True,docked,9.9,6.7,0.95,49,47
+"blur, strong",RL + retry,57,True,docked,23.9,2.27,0.66,119,117
+"blur, strong",RL + retry,58,True,docked,17.3,5.4,1.01,86,84
+"blur, strong",RL + retry,59,True,docked,9.8,2.62,0.5,49,47
+"blur, extreme",RL + retry,0,True,docked,39.9,5.9,0.66,199,174
+"blur, extreme",RL + retry,1,True,docked,13.0,10.95,1.22,65,40
+"blur, extreme",RL + retry,2,False,never found the marker,10.0,,,50,4
+"blur, extreme",RL + retry,3,True,docked,29.3,7.3,1.63,146,117
+"blur, extreme",RL + retry,4,True,docked,11.1,6.57,0.89,55,42
+"blur, extreme",RL + retry,5,True,docked,20.1,1.08,1.76,100,82
+"blur, extreme",RL + retry,6,True,docked,17.1,7.14,1.52,85,74
+"blur, extreme",RL + retry,7,True,docked,32.2,2.69,0.78,161,143
+"blur, extreme",RL + retry,8,True,docked,30.2,8.44,0.87,151,141
+"blur, extreme",RL + retry,9,True,docked,25.4,5.24,1.0,127,106
+"blur, extreme",RL + retry,10,False,lost the marker,13.0,,,65,38
+"blur, extreme",RL + retry,11,False,never found the marker,10.0,,,50,3
+"blur, extreme",RL + retry,12,True,docked,20.6,5.74,2.04,103,78
+"blur, extreme",RL + retry,13,True,docked,8.7,8.31,1.18,43,39
+"blur, extreme",RL + retry,14,True,docked,10.4,9.31,1.42,52,42
+"blur, extreme",RL + retry,15,True,docked,12.0,3.58,0.73,60,43
+"blur, extreme",RL + retry,16,True,docked,33.5,10.85,1.4,167,134
+"blur, extreme",RL + retry,17,True,docked,10.1,16.98,1.32,50,40
+"blur, extreme",RL + retry,18,True,docked,11.5,9.58,1.68,57,40
+"blur, extreme",RL + retry,19,True,docked,30.1,2.37,0.58,150,135
+"blur, extreme",RL + retry,20,True,docked,26.3,4.05,0.42,131,105
+"blur, extreme",RL + retry,21,False,never found the marker,10.0,,,50,7
+"blur, extreme",RL + retry,22,True,docked,32.1,6.47,0.42,160,142
+"blur, extreme",RL + retry,23,True,docked,18.5,0.52,0.46,92,81
+"blur, extreme",RL + retry,24,True,docked,10.6,19.6,2.33,53,40
+"blur, extreme",RL + retry,25,True,docked,26.8,8.78,0.34,134,108
+"blur, extreme",RL + retry,26,False,crooked,10.7,20.19,3.24,53,40
+"blur, extreme",RL + retry,27,True,docked,22.1,1.53,0.16,110,77
+"blur, extreme",RL + retry,28,True,docked,21.2,7.53,2.08,106,71
+"blur, extreme",RL + retry,29,True,docked,14.7,0.17,0.06,73,39
+"blur, extreme",RL + retry,30,True,docked,32.7,5.02,0.79,163,134
+"blur, extreme",RL + retry,31,False,ran out of time,42.0,,,210,189
+"blur, extreme",RL + retry,32,False,never found the marker,10.0,,,50,1
+"blur, extreme",RL + retry,33,True,docked,31.2,3.56,0.09,156,117
+"blur, extreme",RL + retry,34,True,docked,11.1,9.07,2.21,55,39
+"blur, extreme",RL + retry,35,False,never found the marker,10.0,,,50,3
+"blur, extreme",RL + retry,36,True,docked,16.0,11.44,2.72,80,43
+"blur, extreme",RL + retry,37,True,docked,16.9,9.78,2.36,84,73
+"blur, extreme",RL + retry,38,False,never found the marker,10.0,,,50,1
+"blur, extreme",RL + retry,39,False,never found the marker,10.0,,,50,1
+"blur, extreme",RL + retry,40,True,docked,9.9,14.07,2.06,49,40
+"blur, extreme",RL + retry,41,False,never found the marker,10.0,,,50,3
+"blur, extreme",RL + retry,42,True,docked,22.0,6.8,1.43,110,76
+"blur, extreme",RL + retry,43,True,docked,22.6,11.25,1.37,113,102
+"blur, extreme",RL + retry,44,True,docked,16.1,0.36,1.14,80,42
+"blur, extreme",RL + retry,45,True,docked,18.6,7.61,1.4,93,75
+"blur, extreme",RL + retry,46,True,docked,12.9,16.24,2.19,64,41
+"blur, extreme",RL + retry,47,True,docked,25.4,11.83,1.2,127,110
+"blur, extreme",RL + retry,48,True,docked,26.2,4.68,0.67,131,120
+"blur, extreme",RL + retry,49,True,docked,24.4,6.96,0.81,122,79
+"blur, extreme",RL + retry,50,True,docked,9.0,2.44,0.18,45,39
+"blur, extreme",RL + retry,51,True,docked,9.5,13.03,2.43,47,37
+"blur, extreme",RL + retry,52,True,docked,9.2,9.45,2.39,46,41
+"blur, extreme",RL + retry,53,False,never found the marker,10.0,,,50,5
+"blur, extreme",RL + retry,54,True,docked,16.7,2.84,1.81,83,40
+"blur, extreme",RL + retry,55,True,docked,27.0,8.0,1.46,135,110
+"blur, extreme",RL + retry,56,True,docked,14.0,0.95,0.93,70,41
+"blur, extreme",RL + retry,57,True,docked,27.9,1.41,1.12,139,120
+"blur, extreme",RL + retry,58,True,docked,20.7,14.62,1.6,103,76
+"blur, extreme",RL + retry,59,False,never found the marker,10.0,,,50,4
+"dirt, mild",RL + retry,0,True,docked,16.6,1.47,0.92,83,83
+"dirt, mild",RL + retry,1,True,docked,10.7,2.05,0.29,53,53
+"dirt, mild",RL + retry,2,False,lost the marker,12.5,,,62,52
+"dirt, mild",RL + retry,3,False,lost the marker,12.0,,,60,49
+"dirt, mild",RL + retry,4,True,docked,9.3,2.28,1.06,46,46
+"dirt, mild",RL + retry,5,False,ran out of time,41.5,,,207,153
+"dirt, mild",RL + retry,6,True,docked,16.6,4.28,1.08,83,83
+"dirt, mild",RL + retry,7,True,docked,23.7,1.17,0.18,118,118
+"dirt, mild",RL + retry,8,True,docked,15.8,4.21,0.85,79,79
+"dirt, mild",RL + retry,9,True,docked,16.3,3.54,0.8,81,81
+"dirt, mild",RL + retry,10,False,ran out of time,41.6,,,208,194
+"dirt, mild",RL + retry,11,True,docked,10.1,5.02,1.17,50,50
+"dirt, mild",RL + retry,12,True,docked,16.6,0.12,0.16,83,83
+"dirt, mild",RL + retry,13,True,docked,8.9,2.49,0.02,44,44
+"dirt, mild",RL + retry,14,True,docked,9.5,4.47,0.38,47,47
+"dirt, mild",RL + retry,15,True,docked,8.9,0.34,0.75,44,44
+"dirt, mild",RL + retry,16,True,docked,16.6,1.07,0.65,83,83
+"dirt, mild",RL + retry,17,True,docked,9.6,2.2,0.56,48,48
+"dirt, mild",RL + retry,18,True,docked,15.8,0.76,0.35,79,79
+"dirt, mild",RL + retry,19,True,docked,15.8,4.32,1.1,79,79
+"dirt, mild",RL + retry,20,False,ran out of time,41.4,,,207,84
+"dirt, mild",RL + retry,21,True,docked,10.7,1.87,0.74,53,53
+"dirt, mild",RL + retry,22,True,docked,38.7,4.62,0.3,193,193
+"dirt, mild",RL + retry,23,True,docked,9.0,3.32,0.82,45,45
+"dirt, mild",RL + retry,24,True,docked,9.2,5.76,1.0,46,46
+"dirt, mild",RL + retry,25,False,ran out of time,48.7,,,243,199
+"dirt, mild",RL + retry,26,True,docked,24.1,3.57,0.02,120,120
+"dirt, mild",RL + retry,27,True,docked,17.5,0.38,0.23,87,87
+"dirt, mild",RL + retry,28,True,docked,17.5,7.61,1.56,87,87
+"dirt, mild",RL + retry,29,True,docked,9.7,3.93,0.16,48,48
+"dirt, mild",RL + retry,30,True,docked,16.8,6.88,0.56,84,84
+"dirt, mild",RL + retry,31,True,docked,16.2,5.11,1.09,81,81
+"dirt, mild",RL + retry,32,True,docked,24.7,3.91,0.46,123,123
+"dirt, mild",RL + retry,33,True,docked,16.6,4.41,0.79,83,83
+"dirt, mild",RL + retry,34,True,docked,9.4,9.55,0.78,47,47
+"dirt, mild",RL + retry,35,True,docked,10.8,1.52,0.3,54,54
+"dirt, mild",RL + retry,36,True,docked,16.9,1.1,0.76,84,84
+"dirt, mild",RL + retry,37,True,docked,16.4,1.28,1.16,82,82
+"dirt, mild",RL + retry,38,True,docked,17.7,6.69,0.65,88,88
+"dirt, mild",RL + retry,39,True,docked,17.0,0.21,0.5,85,85
+"dirt, mild",RL + retry,40,False,ran out of time,41.6,,,208,208
+"dirt, mild",RL + retry,41,True,docked,10.4,0.49,0.95,52,52
+"dirt, mild",RL + retry,42,True,docked,17.3,7.61,0.21,86,86
+"dirt, mild",RL + retry,43,True,docked,15.7,4.49,0.81,78,78
+"dirt, mild",RL + retry,44,True,docked,9.9,4.32,0.99,49,49
+"dirt, mild",RL + retry,45,True,docked,16.2,1.89,1.29,81,81
+"dirt, mild",RL + retry,46,True,docked,9.2,7.13,1.5,46,46
+"dirt, mild",RL + retry,47,True,docked,16.6,2.35,1.15,83,83
+"dirt, mild",RL + retry,48,True,docked,16.9,4.04,0.97,84,84
+"dirt, mild",RL + retry,49,False,lost the marker,12.6,,,63,50
+"dirt, mild",RL + retry,50,True,docked,8.8,7.22,0.6,44,44
+"dirt, mild",RL + retry,51,True,docked,9.2,1.51,1.22,46,45
+"dirt, mild",RL + retry,52,False,ran out of time,41.5,,,207,203
+"dirt, mild",RL + retry,53,True,docked,10.6,4.95,1.11,53,53
+"dirt, mild",RL + retry,54,True,docked,17.0,0.72,0.25,85,85
+"dirt, mild",RL + retry,55,False,lost the marker,13.2,,,66,47
+"dirt, mild",RL + retry,56,False,lost the marker,11.3,,,56,46
+"dirt, mild",RL + retry,57,True,docked,16.9,2.28,0.39,84,84
+"dirt, mild",RL + retry,58,True,docked,17.4,3.91,0.41,87,87
+"dirt, mild",RL + retry,59,True,docked,9.6,5.57,0.25,48,48
+"dirt, strong",RL + retry,0,False,lost the marker,14.8,,,74,20
+"dirt, strong",RL + retry,1,True,docked,10.7,2.05,0.29,53,53
+"dirt, strong",RL + retry,2,False,lost the marker,12.5,,,62,45
+"dirt, strong",RL + retry,3,False,lost the marker,12.0,,,60,45
+"dirt, strong",RL + retry,4,True,docked,37.2,0.64,0.24,186,156
+"dirt, strong",RL + retry,5,False,never found the marker,10.0,,,50,0
+"dirt, strong",RL + retry,6,True,docked,23.9,0.44,0.34,119,119
+"dirt, strong",RL + retry,7,True,docked,17.0,4.58,0.82,85,80
+"dirt, strong",RL + retry,8,True,docked,15.8,4.21,0.85,79,79
+"dirt, strong",RL + retry,9,True,docked,16.3,3.54,0.8,81,81
+"dirt, strong",RL + retry,10,False,lost the marker,10.8,,,54,37
+"dirt, strong",RL + retry,11,True,docked,10.1,6.92,0.81,50,50
+"dirt, strong",RL + retry,12,True,docked,16.6,0.12,0.16,83,83
+"dirt, strong",RL + retry,13,True,docked,8.9,1.69,0.26,44,44
+"dirt, strong",RL + retry,14,True,docked,9.5,4.73,0.38,47,47
+"dirt, strong",RL + retry,15,False,crooked,37.6,23.92,2.57,188,188
+"dirt, strong",RL + retry,16,True,docked,30.2,8.73,0.91,151,134
+"dirt, strong",RL + retry,17,True,docked,9.8,0.97,0.68,49,47
+"dirt, strong",RL + retry,18,True,docked,15.8,0.74,0.04,79,79
+"dirt, strong",RL + retry,19,True,docked,15.6,9.51,1.23,78,78
+"dirt, strong",RL + retry,20,False,never found the marker,10.0,,,50,0
+"dirt, strong",RL + retry,21,True,docked,18.1,2.48,0.14,90,90
+"dirt, strong",RL + retry,22,False,lost the marker,11.4,,,57,42
+"dirt, strong",RL + retry,23,False,never found the marker,10.0,,,50,0
+"dirt, strong",RL + retry,24,True,docked,9.2,5.9,1.01,46,46
+"dirt, strong",RL + retry,25,False,never found the marker,10.0,,,50,1
+"dirt, strong",RL + retry,26,True,docked,16.7,2.12,0.92,83,83
+"dirt, strong",RL + retry,27,True,docked,10.2,11.42,2.26,51,45
+"dirt, strong",RL + retry,28,True,docked,18.0,15.61,1.91,90,85
+"dirt, strong",RL + retry,29,True,docked,9.7,3.38,0.25,48,48
+"dirt, strong",RL + retry,30,True,docked,16.7,5.94,0.76,83,82
+"dirt, strong",RL + retry,31,True,docked,32.5,7.3,0.01,162,147
+"dirt, strong",RL + retry,32,False,lost the marker,12.4,,,62,51
+"dirt, strong",RL + retry,33,True,docked,16.6,5.81,0.68,83,83
+"dirt, strong",RL + retry,34,True,docked,9.4,1.04,1.18,47,43
+"dirt, strong",RL + retry,35,False,ran out of time,41.5,,,207,207
+"dirt, strong",RL + retry,36,False,lost the marker,6.0,,,30,10
+"dirt, strong",RL + retry,37,True,docked,10.4,11.78,2.43,52,37
+"dirt, strong",RL + retry,38,False,ran out of time,41.4,,,207,207
+"dirt, strong",RL + retry,39,True,docked,10.0,10.83,1.58,50,50
+"dirt, strong",RL + retry,40,False,ran out of time,41.6,,,208,207
+"dirt, strong",RL + retry,41,True,docked,10.4,2.06,0.96,52,52
+"dirt, strong",RL + retry,42,False,lost the marker,12.0,,,60,49
+"dirt, strong",RL + retry,43,False,never found the marker,10.0,,,50,0
+"dirt, strong",RL + retry,44,True,docked,9.9,3.97,0.97,49,49
+"dirt, strong",RL + retry,45,True,docked,17.7,1.13,1.36,88,78
+"dirt, strong",RL + retry,46,True,docked,16.6,0.28,0.31,83,82
+"dirt, strong",RL + retry,47,True,docked,16.6,11.21,2.3,83,83
+"dirt, strong",RL + retry,48,True,docked,10.0,10.29,1.54,50,50
+"dirt, strong",RL + retry,49,False,ran out of time,41.4,,,207,176
+"dirt, strong",RL + retry,50,True,docked,8.9,5.55,0.3,44,44
+"dirt, strong",RL + retry,51,True,docked,9.3,2.91,1.48,46,35
+"dirt, strong",RL + retry,52,False,ran out of time,41.5,,,207,92
+"dirt, strong",RL + retry,53,True,docked,10.6,3.41,0.77,53,53
+"dirt, strong",RL + retry,54,True,docked,10.1,2.32,1.52,50,50
+"dirt, strong",RL + retry,55,False,never found the marker,10.0,,,50,1
+"dirt, strong",RL + retry,56,False,never found the marker,10.0,,,50,0
+"dirt, strong",RL + retry,57,False,never found the marker,10.0,,,50,0
+"dirt, strong",RL + retry,58,True,docked,17.4,3.91,0.41,87,87
+"dirt, strong",RL + retry,59,False,ran out of time,41.4,,,207,179
+"dirt, extreme",RL + retry,0,False,never found the marker,10.0,,,50,0
+"dirt, extreme",RL + retry,1,True,docked,11.3,1.03,0.1,56,50
+"dirt, extreme",RL + retry,2,False,never found the marker,10.0,,,50,0
+"dirt, extreme",RL + retry,3,False,lost the marker,10.8,,,54,30
+"dirt, extreme",RL + retry,4,False,never found the marker,10.0,,,50,4
+"dirt, extreme",RL + retry,5,False,never found the marker,10.0,,,50,0
+"dirt, extreme",RL + retry,6,True,docked,32.2,4.76,1.01,161,161
+"dirt, extreme",RL + retry,7,False,never found the marker,10.0,,,50,2
+"dirt, extreme",RL + retry,8,False,ran out of time,41.4,,,207,196
+"dirt, extreme",RL + retry,9,True,docked,16.5,1.03,0.85,82,78
+"dirt, extreme",RL + retry,10,False,never found the marker,10.0,,,50,6
+"dirt, extreme",RL + retry,11,True,docked,17.0,10.38,1.08,85,84
+"dirt, extreme",RL + retry,12,True,docked,17.3,3.68,0.04,86,64
+"dirt, extreme",RL + retry,13,True,docked,9.1,4.37,0.43,45,33
+"dirt, extreme",RL + retry,14,True,docked,30.4,1.37,0.38,152,152
+"dirt, extreme",RL + retry,15,True,docked,32.5,7.06,1.03,162,155
+"dirt, extreme",RL + retry,16,False,lost the marker,11.9,,,59,44
+"dirt, extreme",RL + retry,17,False,never found the marker,10.0,,,50,1
+"dirt, extreme",RL + retry,18,False,never found the marker,10.0,,,50,0
+"dirt, extreme",RL + retry,19,True,docked,16.2,6.6,1.49,81,81
+"dirt, extreme",RL + retry,20,False,never found the marker,10.0,,,50,0
+"dirt, extreme",RL + retry,21,True,docked,25.3,10.78,0.67,126,90
+"dirt, extreme",RL + retry,22,False,drove away,11.1,,,55,41
+"dirt, extreme",RL + retry,23,False,never found the marker,10.0,,,50,0
+"dirt, extreme",RL + retry,24,False,never found the marker,10.0,,,50,1
+"dirt, extreme",RL + retry,25,False,never found the marker,10.0,,,50,0
+"dirt, extreme",RL + retry,26,True,docked,17.7,0.68,0.79,88,51
+"dirt, extreme",RL + retry,27,False,never found the marker,10.0,,,50,2
+"dirt, extreme",RL + retry,28,False,crooked,9.7,20.79,2.44,48,46
+"dirt, extreme",RL + retry,29,True,docked,9.7,5.3,0.17,48,42
+"dirt, extreme",RL + retry,30,False,ran out of time,42.6,,,213,205
+"dirt, extreme",RL + retry,31,False,never found the marker,10.0,,,50,0
+"dirt, extreme",RL + retry,32,False,lost the marker,12.8,,,64,52
+"dirt, extreme",RL + retry,33,True,docked,16.6,3.25,0.84,83,75
+"dirt, extreme",RL + retry,34,False,never found the marker,10.0,,,50,0
+"dirt, extreme",RL + retry,35,False,lost the marker,12.3,,,61,28
+"dirt, extreme",RL + retry,36,False,never found the marker,10.0,,,50,0
+"dirt, extreme",RL + retry,37,False,never found the marker,10.0,,,50,2
+"dirt, extreme",RL + retry,38,False,never found the marker,10.0,,,50,0
+"dirt, extreme",RL + retry,39,True,docked,11.3,14.33,1.21,56,35
+"dirt, extreme",RL + retry,40,False,lost the marker,10.8,,,54,32
+"dirt, extreme",RL + retry,41,True,docked,14.9,5.36,0.42,74,52
+"dirt, extreme",RL + retry,42,False,never found the marker,10.0,,,50,4
+"dirt, extreme",RL + retry,43,False,never found the marker,10.0,,,50,0
+"dirt, extreme",RL + retry,44,True,docked,9.9,4.07,0.88,49,49
+"dirt, extreme",RL + retry,45,False,never found the marker,10.0,,,50,0
+"dirt, extreme",RL + retry,46,True,docked,16.6,0.24,0.39,83,72
+"dirt, extreme",RL + retry,47,False,never found the marker,10.0,,,50,0
+"dirt, extreme",RL + retry,48,True,docked,16.9,6.52,0.65,84,84
+"dirt, extreme",RL + retry,49,False,never found the marker,10.0,,,50,0
+"dirt, extreme",RL + retry,50,False,lost the marker,17.9,,,89,29
+"dirt, extreme",RL + retry,51,False,lost the marker,5.2,,,26,7
+"dirt, extreme",RL + retry,52,False,lost the marker,11.3,,,56,37
+"dirt, extreme",RL + retry,53,False,crooked,18.1,17.11,3.11,90,86
+"dirt, extreme",RL + retry,54,True,docked,17.0,2.23,0.48,85,85
+"dirt, extreme",RL + retry,55,False,never found the marker,10.0,,,50,0
+"dirt, extreme",RL + retry,56,False,never found the marker,10.0,,,50,0
+"dirt, extreme",RL + retry,57,False,never found the marker,10.0,,,50,0
+"dirt, extreme",RL + retry,58,True,docked,17.4,4.37,0.18,87,85
+"dirt, extreme",RL + retry,59,False,lost the marker,9.4,,,47,18
+"all four, mild",RL + retry,0,False,crooked,16.8,13.3,3.1,84,44
+"all four, mild",RL + retry,1,False,never found the marker,10.0,,,50,6
+"all four, mild",RL + retry,2,False,ran out of time,45.1,,,225,177
+"all four, mild",RL + retry,3,False,never found the marker,10.0,,,50,0
+"all four, mild",RL + retry,4,True,docked,9.3,3.61,1.19,46,46
+"all four, mild",RL + retry,5,False,ran out of time,41.5,,,207,109
+"all four, mild",RL + retry,6,True,docked,16.6,3.24,0.88,83,83
+"all four, mild",RL + retry,7,True,docked,16.8,3.96,0.57,84,80
+"all four, mild",RL + retry,8,True,docked,16.0,4.46,0.56,80,79
+"all four, mild",RL + retry,9,True,docked,16.3,5.38,0.45,81,79
+"all four, mild",RL + retry,10,False,never found the marker,10.0,,,50,0
+"all four, mild",RL + retry,11,True,docked,10.1,4.83,1.23,50,50
+"all four, mild",RL + retry,12,True,docked,9.4,6.59,0.95,47,47
+"all four, mild",RL + retry,13,True,docked,8.9,0.41,0.01,44,43
+"all four, mild",RL + retry,14,True,docked,13.3,1.53,0.67,66,44
+"all four, mild",RL + retry,15,False,ran out of time,41.5,,,207,203
+"all four, mild",RL + retry,16,True,docked,9.5,16.52,2.34,47,46
+"all four, mild",RL + retry,17,True,docked,9.6,2.61,0.6,48,46
+"all four, mild",RL + retry,18,True,docked,8.8,4.1,1.2,44,44
+"all four, mild",RL + retry,19,True,docked,15.6,4.48,0.94,78,76
+"all four, mild",RL + retry,20,False,ran out of time,41.4,,,207,88
+"all four, mild",RL + retry,21,True,docked,10.7,6.41,0.86,53,52
+"all four, mild",RL + retry,22,True,docked,24.1,0.02,0.06,120,119
+"all four, mild",RL + retry,23,True,docked,16.2,0.3,0.41,81,80
+"all four, mild",RL + retry,24,True,docked,10.0,7.17,0.81,50,43
+"all four, mild",RL + retry,25,False,never found the marker,10.0,,,50,0
+"all four, mild",RL + retry,26,True,docked,17.1,3.89,1.16,85,84
+"all four, mild",RL + retry,27,True,docked,17.7,2.93,0.82,88,81
+"all four, mild",RL + retry,28,True,docked,16.7,3.12,1.15,83,82
+"all four, mild",RL + retry,29,True,docked,10.9,2.15,0.29,54,47
+"all four, mild",RL + retry,30,False,never found the marker,10.0,,,50,0
+"all four, mild",RL + retry,31,False,never found the marker,10.0,,,50,0
+"all four, mild",RL + retry,32,True,docked,10.7,3.47,0.7,53,53
+"all four, mild",RL + retry,33,True,docked,23.8,1.14,0.25,119,118
+"all four, mild",RL + retry,34,False,ran out of time,41.8,,,209,205
+"all four, mild",RL + retry,35,True,docked,12.4,1.29,0.31,62,48
+"all four, mild",RL + retry,36,True,docked,16.9,0.18,0.95,84,80
+"all four, mild",RL + retry,37,True,docked,16.4,3.58,0.64,82,69
+"all four, mild",RL + retry,38,True,docked,17.7,1.86,0.72,88,84
+"all four, mild",RL + retry,39,False,lost the marker,11.4,,,57,44
+"all four, mild",RL + retry,40,False,ran out of time,41.6,,,208,199
+"all four, mild",RL + retry,41,False,ran out of time,42.2,,,211,207
+"all four, mild",RL + retry,42,True,docked,17.3,8.23,0.62,86,83
+"all four, mild",RL + retry,43,True,docked,15.7,4.89,0.62,78,78
+"all four, mild",RL + retry,44,True,docked,10.0,4.27,0.28,50,47
+"all four, mild",RL + retry,45,True,docked,16.2,2.83,1.18,81,81
+"all four, mild",RL + retry,46,True,docked,16.1,7.22,1.85,80,37
+"all four, mild",RL + retry,47,False,never found the marker,10.0,,,50,0
+"all four, mild",RL + retry,48,True,docked,16.9,4.01,0.62,84,84
+"all four, mild",RL + retry,49,False,never found the marker,10.0,,,50,5
+"all four, mild",RL + retry,50,True,docked,8.8,7.4,1.0,44,44
+"all four, mild",RL + retry,51,False,lost the marker,5.2,,,26,15
+"all four, mild",RL + retry,52,False,lost the marker,22.5,,,112,52
+"all four, mild",RL + retry,53,True,docked,30.5,6.49,1.59,152,140
+"all four, mild",RL + retry,54,False,lost the marker,11.4,,,57,39
+"all four, mild",RL + retry,55,False,never found the marker,10.0,,,50,0
+"all four, mild",RL + retry,56,False,crooked,23.5,16.46,3.33,117,107
+"all four, mild",RL + retry,57,True,docked,37.6,4.88,0.32,188,186
+"all four, mild",RL + retry,58,True,docked,17.4,3.81,0.29,87,85
+"all four, mild",RL + retry,59,True,docked,9.6,3.12,0.53,48,48
+"all four, strong",RL + retry,0,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,1,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,2,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,3,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,4,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,5,False,lost the marker,8.9,,,44,8
+"all four, strong",RL + retry,6,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,7,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,8,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,9,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,10,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,11,True,docked,16.6,15.22,2.04,83,41
+"all four, strong",RL + retry,12,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,13,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,14,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,15,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,16,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,17,False,never found the marker,10.0,,,50,1
+"all four, strong",RL + retry,18,True,docked,17.2,5.99,1.28,86,40
+"all four, strong",RL + retry,19,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,20,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,21,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,22,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,23,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,24,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,25,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,26,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,27,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,28,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,29,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,30,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,31,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,32,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,33,True,docked,24.5,2.77,0.37,122,112
+"all four, strong",RL + retry,34,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,35,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,36,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,37,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,38,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,39,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,40,False,lost the marker,12.8,,,64,35
+"all four, strong",RL + retry,41,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,42,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,43,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,44,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,45,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,46,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,47,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,48,True,docked,19.7,4.99,0.34,98,52
+"all four, strong",RL + retry,49,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,50,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,51,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,52,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,53,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,54,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,55,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,56,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,57,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,58,False,never found the marker,10.0,,,50,0
+"all four, strong",RL + retry,59,False,never found the marker,10.0,,,50,0
