@@ -145,5 +145,7 @@ def detect(gray, K, dist=None, find=find_corners):
     for rotation, position in zip(rotations, positions):
         normal = cv2.Rodrigues(rotation)[0][:, 2]  # the direction the marker faces
         yaw = np.arctan2(-normal[0], -normal[2])
-        answers.append((float(position[2, 0]), float(position[0, 0]), float(yaw)))
+        answer = (float(position[2, 0]), float(position[0, 0]), float(yaw))
+        if np.all(np.isfinite(answer)):  # for some corner positions OpenCV returns nan
+            answers.append(answer)
     return answers

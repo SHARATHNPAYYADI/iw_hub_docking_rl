@@ -40,11 +40,11 @@ The policy is the same in both columns. It was not trained again.
 
 | Error | Mild: before → after | Strong: before → after | Extreme: before → after |
 |---|---|---|---|
-| Glare | 100% → **100%** | 67% → **95%** | 7% → **37%** |
-| Shadow | 93% → **100%** | 75% → **100%** | 18% → **100%** |
-| Blur | 100% → **100%** | 98% → **100%** | 82% → **100%** |
-| Dirt | 83% → **97%** | 62% → **95%** | 30% → **85%** |
-| All four | 62% → **97%** | 7% → **40%** | not tested |
+| Glare | 100% → **100%** | 67% → **93%** | 7% → **37%** |
+| Shadow | 92% → **100%** | 75% → **100%** | 18% → **100%** |
+| Blur | 100% → **100%** | 98% → **100%** | 78% → **100%** |
+| Dirt | 82% → **95%** | 62% → **93%** | 33% → **87%** |
+| All four | 63% → **97%** | 7% → **40%** | not tested |
 
 Without extra errors, both detectors docked from all 60 starts.
 
@@ -58,11 +58,11 @@ With 60 starts, each percentage can be off by about 6 to 13 points. Every run is
 
 **Docking demo video:**
 
-https://github.com/user-attachments/assets/542b9fb3-4bce-4b70-8408-fd5b66187748
+https://github.com/user-attachments/assets/77d09b91-df0c-46b3-a748-3330f42ccf7a
 
 **Stress test video:**
 
-https://github.com/user-attachments/assets/e927cdd0-c7d6-4cbe-8b28-50e078636074
+https://github.com/user-attachments/assets/33b27d96-2064-4295-8a67-00bb3c08cc08
 
 ## Install
 
